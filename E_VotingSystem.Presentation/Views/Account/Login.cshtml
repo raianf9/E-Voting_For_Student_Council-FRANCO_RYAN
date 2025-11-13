@@ -1,0 +1,10 @@
+﻿@{
+    Layout = null;
+}
+<form method="post" asp-controller="Account" asp-action="Login">
+    <h2>Login</h2>
+    <input name="username" placeholder="username" />
+    <input name="password" placeholder="password" type="password" />
+    <button type="submit">Login</button>
+    <div style="color:red">@ViewBag.Error</div>
+</form>

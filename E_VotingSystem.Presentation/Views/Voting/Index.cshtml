@@ -1,0 +1,33 @@
+﻿@model IEnumerable<E_VotingSystem.Infrastructure.Entities.Candidate>
+
+<h1>Voting Page</h1>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-info">@TempData["Message"]</div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Position</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var candidate in Model)
+        {
+            <tr>
+                <td>@candidate.Name</td>
+                <td>@candidate.Position</td>
+                <td>
+                    <form asp-action="CastVote" method="post">
+                        <input type="hidden" name="candidateId" value="@candidate.Id" />
+                        <button type="submit" class="btn btn-primary">Vote</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

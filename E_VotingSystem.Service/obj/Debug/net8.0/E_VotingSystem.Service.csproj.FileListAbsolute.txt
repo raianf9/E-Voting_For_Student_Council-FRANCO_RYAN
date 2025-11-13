@@ -1,0 +1,15 @@
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\bin\Debug\net8.0\E_VotingSystem.Service.deps.json
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\bin\Debug\net8.0\E_VotingSystem.Service.dll
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\bin\Debug\net8.0\E_VotingSystem.Service.pdb
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\bin\Debug\net8.0\E_VotingSystem.Infrastructure.dll
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\bin\Debug\net8.0\E_VotingSystem.Infrastructure.pdb
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.csproj.AssemblyReference.cache
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.AssemblyInfoInputs.cache
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.AssemblyInfo.cs
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.csproj.CoreCompileInputs.cache
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_Voting.5EDACE3D.Up2Date
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.dll
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\refint\E_VotingSystem.Service.dll
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\E_VotingSystem.Service.pdb
+C:\Users\Chumpion\source\repos\E_VotingSystem\E_VotingSystem.Service\obj\Debug\net8.0\ref\E_VotingSystem.Service.dll

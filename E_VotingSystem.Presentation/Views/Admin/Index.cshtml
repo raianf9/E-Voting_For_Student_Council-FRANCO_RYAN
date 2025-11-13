@@ -1,0 +1,25 @@
+﻿@model IEnumerable<E_VotingSystem.Infrastructure.Entities.Candidate>
+<h2>Admin - Candidates</h2>
+<form method="post" asp-action="Create" asp-controller="Admin">
+    <input name="name" placeholder="Name" />
+    <input name="position" placeholder="Position" />
+    <button type="submit">Add</button>
+</form>
+
+<table>
+    @foreach (var c in Model)
+    {
+        <tr>
+            <td>@c.Name</td>
+            <td>@c.Position</td>
+            <td>
+                <form method="post" asp-action="Delete" asp-controller="Admin">
+                    <input type="hidden" name="id" value="@c.Id" />
+                    <button type="submit">Delete</button>
+                </form>
+            </td>
+        </tr>
+    }
+</table>
+
+<p><a asp-action="Results" asp-controller="Admin">View Results</a></p>

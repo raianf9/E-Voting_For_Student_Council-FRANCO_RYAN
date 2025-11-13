@@ -1,0 +1,500 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\voting\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\voting\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.infrastructure\\votingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|solutionrelative:e_votingsystem.infrastructure\\votingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\controllers\\votingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\controllers\\votingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\admin\\results.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\admin\\results.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\results\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\results\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\interfaces\\icandidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\interfaces\\icandidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\implementations\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\implementations\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\implementations\\voteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\implementations\\voteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\interfaces\\ivoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\interfaces\\ivoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\e_votingsystem.service.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\e_votingsystem.service.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.service\\e_votingsystem.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B0FAB0B3-096F-48A6-AE12-D9C1D23AD696}|E_VotingSystem.Service\\E_VotingSystem.Service.csproj|solutionrelative:e_votingsystem.service\\e_votingsystem.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|solutionrelative:e_votingsystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.presentation\\e_votingsystem.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B54BB55C-D36B-49DA-A67A-A61D7C829EA8}|E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj|solutionrelative:e_votingsystem.presentation\\e_votingsystem.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.infrastructure\\entities\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|solutionrelative:e_votingsystem.infrastructure\\entities\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.infrastructure\\entities\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|solutionrelative:e_votingsystem.infrastructure\\entities\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.infrastructure\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|solutionrelative:e_votingsystem.infrastructure\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|c:\\users\\chumpion\\source\\repos\\e_votingsystem\\e_votingsystem.infrastructure\\e_votingsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0DC6C76B-9516-450F-AA75-D7082BF0B1F7}|E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj|solutionrelative:e_votingsystem.infrastructure\\e_votingsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:11:29.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:10:07.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VotingController.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\VotingController.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Controllers\\VotingController.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\VotingController.cs",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Controllers\\VotingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:10:27.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:54:45.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Results.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Admin\\Results.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Admin\\Results.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Admin\\Results.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Admin\\Results.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:13:29.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Voting\\Index.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Voting\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Voting\\Index.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Voting\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:12:05.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VotingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\VotingDbContext.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Infrastructure\\VotingDbContext.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\VotingDbContext.cs",
+              "RelativeToolTip": "E_VotingSystem.Infrastructure\\VotingDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:05:25.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Program.cs",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwC4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:08:48.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:12:55.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T13:15:28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Results\\Index.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Results\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Results\\Index.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Results\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:51:58.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Class1.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Class1.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Class1.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:58:29.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:06:36.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICandidateService.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Interfaces\\ICandidateService.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Interfaces\\ICandidateService.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Interfaces\\ICandidateService.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Interfaces\\ICandidateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:06:50.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Implementations\\UserService.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Implementations\\UserService.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:07:20.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CandidateService.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Implementations\\CandidateService.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Implementations\\CandidateService.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Implementations\\CandidateService.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Implementations\\CandidateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:08:04.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:13:49.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ResultsController.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\ResultsController.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Controllers\\ResultsController.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\ResultsController.cs",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Controllers\\ResultsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:51:13.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:39:29.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:33:43.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VoteService.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Implementations\\VoteService.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Implementations\\VoteService.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Implementations\\VoteService.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Implementations\\VoteService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:08:18.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IVoteService.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Interfaces\\IVoteService.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\Interfaces\\IVoteService.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\Interfaces\\IVoteService.cs",
+              "RelativeToolTip": "E_VotingSystem.Service\\Interfaces\\IVoteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:07:02.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "E_VotingSystem.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "RelativeToolTip": "E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T11:59:15.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "E_VotingSystem.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:57:52.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Infrastructure\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Entities\\User.cs",
+              "RelativeToolTip": "E_VotingSystem.Infrastructure\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:04:14.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "E_VotingSystem.Service",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "RelativeDocumentMoniker": "E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "RelativeToolTip": "E_VotingSystem.Service\\E_VotingSystem.Service.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T12:29:52.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "E_VotingSystem.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj",
+              "RelativeToolTip": "E_VotingSystem.Infrastructure\\E_VotingSystem.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T12:03:38.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Candidate.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Entities\\Candidate.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Infrastructure\\Entities\\Candidate.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Entities\\Candidate.cs",
+              "RelativeToolTip": "E_VotingSystem.Infrastructure\\Entities\\Candidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:04:37.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Vote.cs",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Entities\\Vote.cs",
+              "RelativeDocumentMoniker": "E_VotingSystem.Infrastructure\\Entities\\Vote.cs",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Infrastructure\\Entities\\Vote.cs",
+              "RelativeToolTip": "E_VotingSystem.Infrastructure\\Entities\\Vote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:04:53.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "E_VotingSystem.Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj",
+              "RelativeDocumentMoniker": "E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj",
+              "ToolTip": "C:\\Users\\Chumpion\\source\\repos\\E_VotingSystem\\E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj",
+              "RelativeToolTip": "E_VotingSystem.Presentation\\E_VotingSystem.Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T11:58:36.198Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

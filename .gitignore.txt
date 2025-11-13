@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.dbmdl
+*.log
+*.vscode/
+
+# Rider
+.idea/
+
+# Others
+*.DS_Store

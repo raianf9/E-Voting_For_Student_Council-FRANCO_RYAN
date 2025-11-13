@@ -1,0 +1,13 @@
+﻿@model IEnumerable<(E_VotingSystem.Infrastructure.Entities.Candidate candidate, int votes)>
+<h2>Results</h2>
+<table>
+    <tr><th>Candidate</th><th>Position</th><th>Votes</th></tr>
+    @foreach (var r in Model)
+    {
+        <tr>
+            <td>@r.candidate.Name</td>
+            <td>@r.candidate.Position</td>
+            <td>@r.votes</td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,29 @@
+﻿@model Dictionary<string, List<(string Name, int Votes)>>
+
+@{
+    ViewData["Title"] = "Election Results";
+}
+
+<h1>Election Results</h1>
+
+@foreach (var position in Model.Keys)
+{
+    <h3>@position</h3>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Candidate</th>
+                <th>Votes</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var candidate in Model[position])
+            {
+                <tr>
+                    <td>@candidate.Name</td>
+                    <td>@candidate.Votes</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
